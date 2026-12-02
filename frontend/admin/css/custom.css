@@ -1,0 +1,17 @@
+@charset "utf-8";
+/* CSS Document */
+.d-flex {
+    display: flex!important;
+}
+.text-center {
+    text-align: center!important;
+}
+.mb-auto {
+    margin-bottom: auto!important;
+}
+.flex-column {
+    flex-direction: column!important;
+}
+.main-layout .profile{ display:none;}
+
+.remove-this{ position:absolute; right:20px; top:0px;}
